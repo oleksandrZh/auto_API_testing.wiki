@@ -8,8 +8,7 @@ The script contains information who to setup automation API testing process
 
 # Installation
 First of all
-
-[Install POSTMAN] (https://www.getpostman.com/apps)
+[Install Postman](https://www.getpostman.com/apps)
 
 
 
