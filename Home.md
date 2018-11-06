@@ -4,7 +4,7 @@ The script contains information who to setup automation API testing process
 
 [Installation](https://github.com/oleksandrZh/auto_API_testing/wiki#installation)
 
-[Create POSTMAN test script ](https://github.com/oleksandrZh/auto_API_testing/wiki#Create_postman_test_script)
+[Create POSTMAN test script ](https://github.com/oleksandrZh/auto_API_testing/wiki#create-postman-test-script)
 
 # Installation
 
