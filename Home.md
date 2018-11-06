@@ -8,6 +8,7 @@ The script contains information who to setup automation API testing process
 
 # Installation
 First of all
+
 [Install Postman](https://www.getpostman.com/apps)
 
 [Install Jenkins](https://jenkins.io/doc/book/installing)
